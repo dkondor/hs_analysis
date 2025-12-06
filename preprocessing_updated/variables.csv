@@ -1,0 +1,103 @@
+Variable,ShortName,Type,Section,Subsection
+Polity Population,PolPop,numeric,Social Complexity variables,Social Scale
+Polity territory,PolTerr,numeric,Social Complexity variables,Social Scale
+Population of the largest settlement,CapPop,numeric,Social Complexity variables,Social Scale
+Administrative levels,AdmLev,numeric,Social Complexity variables,Hierarchical Complexity
+Military levels,MilLev,numeric,Social Complexity variables,Hierarchical Complexity
+Religious levels,ReligLev,numeric,Social Complexity variables,Hierarchical Complexity
+Settlement hierarchy,SettlHier,numeric,Social Complexity variables,Hierarchical Complexity
+Professional military officers,ProfOfficer,binary,Social Complexity variables,Professions
+Professional soldiers,ProfSoldier,binary,Social Complexity variables,Professions
+Professional priesthood,ProfPriest,binary,Social Complexity variables,Professions
+Full-time bureaucrats,FullTBur,binary,Social Complexity variables,Bureaucracy characteristics
+Examination system,ExamSyst,binary,Social Complexity variables,Bureaucracy characteristics
+Merit promotion,MeritProm,binary,Social Complexity variables,Bureaucracy characteristics
+Specialized government buildings,GovtBldg,binary,Social Complexity variables,Bureaucracy characteristics
+Courts,Court,binary,Social Complexity variables,Law
+Formal legal code,LegCode,binary,Social Complexity variables,Law
+Judges,Judge,binary,Social Complexity variables,Law
+Professional Lawyers,Lawyer,binary,Social Complexity variables,Law
+irrigation systems,Irrigation,binary,Social Complexity variables,Specialized Buildings: polity owned
+drinking water supply systems,WaterSuppl,binary,Social Complexity variables,Specialized Buildings: polity owned
+markets,Market,binary,Social Complexity variables,Specialized Buildings: polity owned
+food storage sites,FoodStor,binary,Social Complexity variables,Specialized Buildings: polity owned
+Roads,Road,binary,Social Complexity variables,Specialized Buildings: polity owned
+Bridges,Bridge,binary,Social Complexity variables,Specialized Buildings: polity owned
+Canals,Canal,binary,Social Complexity variables,Specialized Buildings: polity owned
+Ports,Port,binary,Social Complexity variables,Specialized Buildings: polity owned
+Mines or quarries,Mine,binary,Social Complexity variables,Specialized Buildings: polity owned
+Couriers,Courier,binary,Social Complexity variables,Information
+Postal stations,PostStation,binary,Social Complexity variables,Information
+General postal service,PostService,binary,Social Complexity variables,Information
+Mnemonic devices,Mnemonic,binary,Social Complexity variables,Information
+Nonwritten records,NonWRecord,binary,Social Complexity variables,Information
+Written records,WRecord,binary,Social Complexity variables,Information
+Script,Script,binary,Social Complexity variables,Information
+Lists tables and classifications,Lists,binary,Social Complexity variables,Information
+Calendar,Calendar,binary,Social Complexity variables,Information
+Sacred Texts,SacrTxt,binary,Social Complexity variables,Information
+Religious literature,ReligLit,binary,Social Complexity variables,Information
+Practical literature,PractLit,binary,Social Complexity variables,Information
+History,History,binary,Social Complexity variables,Information
+Philosophy,Philosophy,binary,Social Complexity variables,Information
+Scientific literature,SciLit,binary,Social Complexity variables,Information
+Fiction,Fiction,binary,Social Complexity variables,Information
+Articles,Article,binary,Social Complexity variables,Information
+Tokens,Token,binary,Social Complexity variables,Information
+Precious metals,PrecMetal,binary,Social Complexity variables,Information
+Foreign coins,ForCoin,binary,Social Complexity variables,Information
+Indigenous coins,IndigCoin,binary,Social Complexity variables,Information
+Paper currency,PaperCurr,binary,Social Complexity variables,Information
+Copper,Copper,binary,Warfare variables,Military Technologies
+Bronze,Bronze,binary,Warfare variables,Military Technologies
+Iron,Iron,binary,Warfare variables,Military Technologies
+Steel,Steel,binary,Warfare variables,Military Technologies
+Javelins,Javelin,binary,Warfare variables,Military Technologies
+Atlatl,Atlatl,binary,Warfare variables,Military Technologies
+Slings,Sling,binary,Warfare variables,Military Technologies
+Self bow,SelfBow,binary,Warfare variables,Military Technologies
+Composite bow,CompBow,binary,Warfare variables,Military Technologies
+Crossbow,Crossbow,binary,Warfare variables,Military Technologies
+Tension siege engines,TensSiege,binary,Warfare variables,Military Technologies
+Sling siege engines,SlingSiege,binary,Warfare variables,Military Technologies
+Gunpowder siege artillery,Artillery,binary,Warfare variables,Military Technologies
+Handheld firearms,HandGun,binary,Warfare variables,Military Technologies
+War clubs,WarClub,binary,Warfare variables,Military Technologies
+Battle axes,BattleAxe,binary,Warfare variables,Military Technologies
+Daggers,Dagger,binary,Warfare variables,Military Technologies
+Swords,Sword,binary,Warfare variables,Military Technologies
+Spears,Spear,binary,Warfare variables,Military Technologies
+Polearms,Polearm,binary,Warfare variables,Military Technologies
+Donkeys,Donkey,binary,Warfare variables,Military Technologies
+Horses,Horse,binary,Warfare variables,Military Technologies
+Camels,Camel,binary,Warfare variables,Military Technologies
+Elephants,Elephant,binary,Warfare variables,Military Technologies
+Wood bark etc,WoodArmor,binary,Warfare variables,Military Technologies
+Leather cloth,LeathArmor,binary,Warfare variables,Military Technologies
+Shields,Shield,binary,Warfare variables,Military Technologies
+Helmets,Helmet,binary,Warfare variables,Military Technologies
+Breastplates,Breastplate,binary,Warfare variables,Military Technologies
+Limb protection,LimbProt,binary,Warfare variables,Military Technologies
+Chainmail,Chainmail,binary,Warfare variables,Military Technologies
+Scaled armor,ScaleArmor,binary,Warfare variables,Military Technologies
+Laminar armor,LaminArmor,binary,Warfare variables,Military Technologies
+Plate armor,PlateArmor,binary,Warfare variables,Military Technologies
+Settlements in a defensive position,DefPosition,binary,Warfare variables,Military Technologies
+Wooden palisades,Palisade,binary,Warfare variables,Military Technologies
+Earth ramparts,Rampart,binary,Warfare variables,Military Technologies
+Ditch,Ditch,binary,Warfare variables,Military Technologies
+Moat,Moat,binary,Warfare variables,Military Technologies
+Stone walls (non-mortared),NonMStone,binary,Warfare variables,Military Technologies
+Stone walls (mortared),StoneWall,binary,Warfare variables,Military Technologies
+Fortified camps,FortCamp,binary,Warfare variables,Military Technologies
+Complex fortifications,ComplxFort,binary,Warfare variables,Military Technologies
+Long walls,LongWall,numeric,Warfare variables,Military Technologies
+Modern fortifications,ModernFort,binary,Warfare variables,Military Technologies
+elite status is hereditary,HeredStatus,binary,Social Mobility,Status
+Moral concern is primary,PrimaryMSP,binary,Religion and Normative Ideology,Moralizing Supernatural Powers
+Moralizing enforcement is certain,CertainMSP,binary,Religion and Normative Ideology,Moralizing Supernatural Powers
+Moralizing norms are broad,BroadMSP,binary,Religion and Normative Ideology,Moralizing Supernatural Powers
+Moralizing enforcement is targeted,TargetedMSP,binary,Religion and Normative Ideology,Moralizing Supernatural Powers
+Moralizing enforcement of rulers,RulerMSP,binary,Religion and Normative Ideology,Moralizing Supernatural Powers
+Moralizing religion adopted by elites,ElitesMSP,binary,Religion and Normative Ideology,Moralizing Supernatural Powers
+Moralizing religion adopted by commoners,CommonersMSP,binary,Religion and Normative Ideology,Moralizing Supernatural Powers
