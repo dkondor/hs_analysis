@@ -1,0 +1,358 @@
+variable_name|year_from|year_to|polity_name|polity_new_ID|polity_old_ID|human_sacrifice_abbr|human_sacrifice_long|confidence|is_disputed|expert_checked|DRB_reviewed
+human_sacrifice|-9600|-7101|Konya Plain - Early Neolithic|tr_konya_enl|TrNeoER|U|Unknown|Confident|False|True|True
+human_sacrifice|-7800|-7201|Pre-Ceramic Period|ir_susiana_pre_ceramic|IrPrCer|U|Unknown|Confident|False|True|True
+human_sacrifice|-7200|-7001|Formative Period|ir_susiana_formative|IrForma|U|Unknown|Confident|False|True|True
+human_sacrifice|-7100|-7001|Konya Plain - Early Neolithic|tr_konya_enl|TrNeoER|A|Absent|Inferred|False|True|True
+human_sacrifice|-7000|-6601|Konya Plain - Ceramic Neolithic|tr_konya_mnl|TrNeoCR|A|Absent|Inferred|False|True|True
+human_sacrifice|-7000|-6001|Susiana - Muhammad Jaffar|ir_susiana_archaic|IrArcha|U|Unknown|Confident|False|True|True
+human_sacrifice|-7000|-3001|Neolithic Crete|gr_crete_nl|GrCrNeo|U|Unknown|Confident|False|True|True
+human_sacrifice|-6600|-6001|Konya Plain - Late Neolithic|tr_konya_lnl|TrNeoLT|A|Absent|Inferred|False|True|True
+human_sacrifice|-6000|-5701|Susiana A|ir_susiana_a|IrKhzE*|U|Unknown|Confident|False|True|True
+human_sacrifice|-6000|-5501|Konya Plain - Early Chalcolithic|tr_konya_eca|TrClcER|U|Unknown|Confident|False|True|True
+human_sacrifice|-5700|-5101|Susiana B|ir_susiana_b|IrKhzEM|U|Unknown|Confident|False|True|True
+human_sacrifice|-5500|-4001|Kachi Plain - Ceramic Neolithic|pk_kachi_lnl|PkCeraN|U|Unknown|Confident|False|True|True
+human_sacrifice|-5500|-3001|Konya Plain - Late Chalcolithic|tr_konya_lca|TrClcLT|U|Unknown|Confident|False|True|True
+human_sacrifice|-5100|-4701|Susiana - Early Ubaid|ir_susiana_ubaid_1|IrKhzM*|U|Unknown|Confident|False|True|True
+human_sacrifice|-5000|-3501|Yangshao|cn_yangshao|CnYngsh|P|Present|Inferred|False|True|True
+human_sacrifice|-4700|-4301|Susiana - Late Ubaid|ir_susiana_ubaid_2|IrKhzL*|U|Unknown|Confident|False|True|True
+Human_sacrifice|-4400|-3800|Badarian|eg_badarian|EgBadar|A|Absent|Inferred|False|True|True
+human_sacrifice|-4300|-3801|Susa I|ir_susa_1|IrSusa1|U|Unknown|Confident|False|True|True
+human_sacrifice|-4000|-3201|Kachi Plain - Chalcolithic|pk_kachi_ca|PkChalc|U|Unknown|Confident|False|True|True
+human_sacrifice|-3800|-3551|Naqada I|eg_naqada_1|EgNaqa1|A|Absent|Inferred|False|True|True
+human_sacrifice|-3800|-3101|Susa II|ir_susa_2|IrSusa2|U|Unknown|Confident|False|True|True
+human_sacrifice|-3600|-1801|Latium - Copper Age|it_latium_ca|ItLatCA|A|Absent|Inferred|False|True|True
+human_sacrifice|-3550|-3301|Naqada II|eg_naqada_2|EgNaqa2|A|Absent|Confident|True|True|True
+human_sacrifice|-3550|-3301|Naqada II|eg_naqada_2|EgNaqa2|P|Present|Confident|True|True|True
+human_sacrifice|-3500|-3001|Yangshao|cn_yangshao|CnYngsh|P|Present|Confident|False|True|True
+human_sacrifice|-3500|-2001|Sarazm|tj_sarasm|TjSaraz|U|Unknown|Confident|False|True|True
+Human_sacrifice|-3500|-1201|Neolithic Yemen|ye_yemen_lnl|YeNeoL*|A|Absent|Inferred|False|True|True
+human_sacrifice|-3300|-3101|Egypt - Dynasty 0|eg_naqada_3|EgNaqa3|A|Absent|Confident|True|True|True
+human_sacrifice|-3300|-3101|Egypt - Dynasty 0|eg_naqada_3|EgNaqa3|P|Present|Confident|True|True|True
+human_sacrifice|-3200|-2501|Kachi Plain - Pre-Urban Period|pk_kachi_pre_urban|PkPreUr|U|Unknown|Confident|False|True|True
+human_sacrifice|-3200|-2301|Beaker Culture|fr_beaker_eba|FrBeakr|U|Unknown|Confident|False|True|True
+human_sacrifice|-3100|-2901|Egypt - Dynasty I|eg_dynasty_1|EgDyn1*|P|Present|Confident|False|True|True
+human_sacrifice|-3100|-2676|Susa III|ir_susa_3|IrSusa3|A|Absent|Inferred|False|True|True
+human_sacrifice|-3000|-2901|Konya Plain - Early Bronze Age|tr_konya_eba|TrBrzER|P|Present|Inferred|False|True|True
+human_sacrifice|-3000|-1901|Prepalatial Crete|gr_crete_pre_palace|GrCrPre|U|Unknown|Confident|False|True|True
+human_sacrifice|-3000|-1900|Longshan|cn_longshan|CnLngsh|P|Present|Confident|False|True|True
+human_sacrifice|-2900|-2687|Egypt - Dynasty II|eg_dynasty_2|EgDyn2*|P|Present|Confident|True|True|True
+human_sacrifice|-2900|-2687|Egypt - Dynasty II|eg_dynasty_2|EgDyn2*|A|Absent|Confident|True|True|True
+human_sacrifice|-2900|-2001|Konya Plain - Early Bronze Age|tr_konya_eba|TrBrzER|U|Unknown|Confident|False|True|True
+human_sacrifice|-2675|-2251|Elam - Awan Dynasty I|ir_elam_1|IrAwanE|A|Absent|Inferred|False|True|True
+human_sacrifice|-2650|-2351|Egypt - Classic Old Kingdom|eg_old_k_1|EgOldK1|A|Absent|Inferred|False|True|True
+human_sacrifice|-2500|-2101|Kachi Plain - Urban Period I|pk_kachi_urban_1|PkUrbn1|A|Absent|Inferred|False|True|True
+human_sacrifice|-2350|-2151|Egypt - Late Old Kingdom|eg_old_k_2|EgOldK2|A|Absent|Inferred|False|True|True
+human_sacrifice|-2300|-2201|Beaker Culture|fr_beaker_eba|FrBeakr|P|Present|Inferred|False|True|True
+human_sacrifice|-2250|-2113|Akkadian Empire|iq_akkad_emp|IqAkkad|P|Present|Confident|True|True|True
+human_sacrifice|-2250|-2113|Akkadian Empire|iq_akkad_emp|IqAkkad|A|Absent|Confident|True|True|True
+human_sacrifice|-2200|-1001|Atlantic Complex|fr_atlantic_complex|FrAtlBA|U|Unknown|Confident|False|True|True
+human_sacrifice|-2150|-2017|Egypt - Period of the Regions|eg_regions|EgRegns|P|Present|Confident|True|True|True
+human_sacrifice|-2150|-2017|Egypt - Period of the Regions|eg_regions|EgRegns|A|Absent|Confident|True|True|True
+human_sacrifice|-2112|-2029|Ur - Dynasty III|iq_ur_dyn_3|IqUrIII|P|Present|Confident|False|True|True
+human_sacrifice|-2100|-1801|Kachi Plain - Urban Period II|pk_kachi_urban_2|PkUrbn2|A|Absent|Inferred|False|True|True
+human_sacrifice|-2028|-1940|Elam - Shimashki Period|ir_elam_2|IrShima|A|Absent|Inferred|False|True|True
+human_sacrifice|-2016|-1721|Egypt - Middle Kingdom|eg_middle_k|EgMidKg|P|Present|Inferred|False|True|True
+human_sacrifice|-2000|-1701|Middle Bronze Age in Central Anatolia|tr_central_anatolia_mba|TrBrzMD|U|Unknown|Confident|False|True|True
+human_sacrifice|-2000|-1181|Canaan|il_canaan|IlCanaa|P|Present|Confident|False|True|True
+human_sacrifice|-1900|-1701|The Old Palace Crete|gr_crete_old_palace|GrCrOPa|A|Absent|Confident|True|True|True
+human_sacrifice|-1900|-1701|Elam - Early Sukkalmah|ir_elam_3|IrSukkE|A|Absent|Inferred|False|True|True
+human_sacrifice|-1900|-1701|The Old Palace Crete|gr_crete_old_palace|GrCrOPa|P|Present|Confident|True|True|True
+human_sacrifice|-1850|-1651|Erlitou|cn_erlitou|CnErlit|P|Present|Confident|False|True|True
+human_sacrifice|-1800|-1401|Andronovo|kz_andronovo|KzAndro|A|Absent|Inferred|False|True|True
+human_sacrifice|-1800|-1301|Kachi Plain - Post-Urban Period|pk_kachi_post_urban|PkPostU|U|Unknown|Confident|False|True|True
+human_sacrifice|-1800|-1001|Latium - Bronze Age|it_latium_ba|ItLatBA|U|Unknown|Confident|False|True|True
+human_sacrifice|-1720|-1567|Egypt - Thebes-Hyksos Period|eg_thebes_hyksos|EgThebH|A|Absent|Confident|False|True|True
+human_sacrifice|-1700|-1501|Elam - Late Sukkalmah|ir_elam_4|IrSukkL|A|Absent|Inferred|False|True|True
+human_sacrifice|-1700|-1451|New Palace Crete|gr_crete_new_palace|GrCrNPa|P|Present|Confident|True|True|True
+human_sacrifice|-1700|-1451|New Palace Crete|gr_crete_new_palace|GrCrNPa|A|Absent|Confident|True|True|True
+human_sacrifice|-1650|-1501|Hatti - Old Kingdom|tr_hatti_old_k|TrHatOK|P|Present|Inferred|False|True|True
+human_sacrifice|-1650|-1251|Erligang|cn_erligang|CnErlig|P|Present|Confident|False|True|True
+human_sacrifice|-1550|-1294|Egypt - New Kingdom Thutmosid Period|eg_new_k_1|EgNKThu|A|Absent|Inferred|False|True|True
+human_sacrifice|-1500|-1401|Elam - Kidinuid Period|ir_elam_5|IrMElm1|A|Absent|Inferred|False|True|True
+human_sacrifice|-1500|-1400|Konya Plain - Late Bronze Age II|tr_konya_lba|TrBrzL2|P|Present|Inferred|False|True|True
+human_sacrifice|-1450|-1301|Monopalatial Crete|gr_crete_mono_palace|GrCrMPa|P|Present|Confident|True|True|True
+human_sacrifice|-1450|-1301|Monopalatial Crete|gr_crete_mono_palace|GrCrMPa|A|Absent|Confident|True|True|True
+human_sacrifice|-1400|-1151|Oaxaca - Tierras Largas|mx_tierras_largas|MxTieLa|A|Absent|Inferred|False|True|True
+human_sacrifice|-1400|-1000|Koktepe I|uz_koktepe_1|UzKok01|U|Unknown|Confident|False|True|True
+human_sacrifice|-1400|-400|Early Xiongnu|mn_hunnu_early|MnXngnE|U|Unknown|Confident|False|True|True
+human_sacrifice|-1399|-1200|Elam - Igihalkid Period|ir_elam_6|IrMElm2|A|Absent|Inferred|False|True|True
+human_sacrifice|-1344|-1181|Hatti - New Kingdom|tr_hatti_new_k|TrHatNK|P|Present|Inferred|False|True|True
+human_sacrifice|-1300|-1201|Postpalatial Crete|gr_crete_post_palace_1|GrCrPPa|P|Present|Confident|False|True|True
+human_sacrifice|-1300|-551|Kachi Plain - Proto-Historic Period|pk_kachi_proto_historic|PkProto|U|Unknown|Confident|False|True|True
+human_sacrifice|-1293|-1071|Egypt - New Kingdom Ramesside Period|eg_new_k_2|EgNKRam|A|Absent|Inferred|False|True|True
+human_sacrifice|-1250|-1123|Late Shang|cn_late_shang_dyn|CnShang|P|Present|Confident|False|True|True
+human_sacrifice|-1200|-1001|Final Postpalatial Crete|gr_crete_post_palace_2|GrCrFPa|P|Present|Confident|False|True|True
+Human_sacrifice|-1200|-801|Yemen - Late Bronze Age|ye_yemen_lba|YeLBA**|A|Absent|Inferred|False|True|True
+human_sacrifice|-1199|-1100|Elam - Shutrukid Period|ir_elam_7|IrMElm3|A|Absent|Inferred|False|True|True
+human_sacrifice|-1180|-1031|Phoenician Empire|lb_phoenician_emp|LbAcPho|P|Present|Inferred|False|True|True
+human_sacrifice|-1180|-901|Neo-Hittite Kingdoms|tr_neo_hittite_k|TrNHitt|P|Present|Inferred|False|True|True
+human_sacrifice|-1150|-701|Oaxaca - San Jose|mx_san_jose|MxSanGu|A|Absent|Inferred|False|True|True
+human_sacrifice|-1122|-795|Western Zhou|cn_western_zhou_dyn|CnWZhou|P|Present|Confident|False|True|True
+human_sacrifice|-1100|-901|Elam - Crisis Period|ir_elam_8|IrElmCP|A|Absent|Inferred|False|True|True
+human_sacrifice|-1069|-761|Egypt - Thebes-Libyan Period|eg_thebes_libyan|EgThebL|A|Absent|Confident|True|True|True
+human_sacrifice|-1069|-761|Egypt - Thebes-Libyan Period|eg_thebes_libyan|EgThebL|P|Present|Confident|True|True|True
+human_sacrifice|-1030|-722|Yisrael|il_yisrael|IlYisrl|P|Present|Inferred|False|True|True
+human_sacrifice|-1000|-901|Hallstatt A-B1|fr_hallstatt_a_b1|FrHallA|P|Present|Confident|False|True|True
+human_sacrifice|-1000|-717|Latium - Iron Age|it_latium_ia|ItLatIA|P|Present|Confident|False|True|True
+human_sacrifice|-1000|-711|Geometric Crete|gr_crete_geometric|GrCrGeo|P|Present|Inferred|False|True|True
+human_sacrifice|-999|-751|Ancient Khwarazm|uz_khwarasm_1|UzKhw01|U|Unknown|Confident|False|True|True
+human_sacrifice|-911|-612|Neo-Assyrian Empire|iq_neo_assyrian_emp|IqNAssr|P|Present|Confident|False|True|True
+human_sacrifice|-900|-744|Elam I|ir_neo_elam_1|IrNElm1|A|Absent|Inferred|False|True|True
+human_sacrifice|-900|-701|Hallstatt B2-3|fr_hallstatt_b2_3|FrHallB|A|Absent|Confident|True|True|True
+human_sacrifice|-900|-701|Hallstatt B2-3|fr_hallstatt_b2_3|FrHallB|P|Present|Confident|True|True|True
+human_sacrifice|-900|-696|Phrygian Kingdom|tr_phrygian_k|TrPhryg|A|Absent|Inferred|False|True|True
+Human_sacrifice|-800|-451|Sabaean Commonwealth|ye_sabaean_commonwealth|YeSabaC|A|Absent|Inferred|False|True|True
+human_sacrifice|-780|-489|Jin|cn_jin_spring_and_autumn|CnJinSA|P|Present|Confident|False|True|True
+human_sacrifice|-750|-600|Koktepe II|uz_koktepe_2|UzKok02|U|Unknown|Confident|False|True|True
+human_sacrifice|-747|-665|Egypt - Kushite Period|eg_kushite|SdKusht|U|Unknown|Confident|False|True|True
+human_sacrifice|-743|-647|Elam II|ir_neo_elam_2|IrNElm2|A|Absent|Inferred|False|True|True
+human_sacrifice|-716|-510|Roman Kingdom|it_roman_k|ItRomRg|A|Absent|Confident|True|True|True
+human_sacrifice|-716|-510|Roman Kingdom|it_roman_k|ItRomRg|P|Present|Confident|True|True|True
+human_sacrifice|-710|-501|Archaic Crete|gr_crete_archaic|GrCrArc|P|Present|Inferred|False|True|True
+human_sacrifice|-700|-601|Hallstatt C|fr_hallstatt_c|FrHallC|P|Present|Inferred|False|True|True
+human_sacrifice|-700|-501|Oaxaca - Rosario|mx_rosario|MxRosar|P|Present|Confident|False|True|True
+human_sacrifice|-670|-547|Kingdom of Lydia|tr_lydia_k|TrLydia|U|Unknown|Confident|False|True|True
+human_sacrifice|-664|-526|Egypt - Saite Period|eg_saite|EgSaite|A|Absent|Inferred|False|True|True
+human_sacrifice|-612|-540|Elam III|ir_neo_elam_3|IrNElm3|A|Absent|Inferred|False|True|True
+human_sacrifice|-600|-475|Hallstatt D|fr_hallstatt_d|FrHallD|P|Present|Confident|False|True|True
+human_sacrifice|-600|-325|Mahajanapada era|in_mahajanapada|InMahaJ|A|Absent|Inferred|False|True|True
+human_sacrifice|-600|-151|Cahokia - Early Woodland|us_woodland_1|USMisEW|A|Absent|Inferred|False|True|True
+human_sacrifice|-550|-331|Achaemenid Empire|ir_achaemenid_emp|IrAchae|P|Present|Inferred|False|True|True
+human_sacrifice|-509|-265|Early Roman Republic|it_roman_rep_1|ItRomER|P|Present|Confident|False|True|True
+human_sacrifice|-500|-323|Classical Crete|gr_crete_classical|GrCrCls|A|Absent|Confident|False|True|True
+human_sacrifice|-500|-301|Early Monte Alban I|mx_monte_alban_1_early|MxAlb1E|P|Present|Confident|False|True|True
+human_sacrifice|-474|-325|La Tene A-B1|fr_la_tene_a_b1|FrTeneA|P|Present|Confident|False|True|True
+Human_sacrifice|-450|-111|Qatabanian Commonwealth|ye_qatabanian_commonwealth|YeQatab|A|Absent|Inferred|False|True|True
+Human_sacrifice|-445|-225|Early Wei Dynasty|cn_wei_dyn_warring_states|CnWeiWS|P|Present|Confident|False|True|True
+human_sacrifice|-404|-343|Egypt - Inter-Occupation Period|eg_inter_occupation|EgIntOc|A|Absent|Inferred|False|True|True
+human_sacrifice|-400|499|Java - Buni Culture|id_buni|IdCJBun|U|Unknown|Confident|False|True|True
+human_sacrifice|-399|-300|Early Xiongnu|mn_hunnu_early|MnXngnE|P|Present|Inferred|False|True|True
+human_sacrifice|-324|-175|La Tene B2-C1|fr_la_tene_b2_c1|FrTeneB|P|Present|Confident|False|True|True
+human_sacrifice|-323|-69|Hellenistic Crete|gr_crete_hellenistic|GrCrHel|A|Absent|Confident|False|True|True
+human_sacrifice|-312|-63|Seleucids|ir_seleucid_emp|IrSeleu|A|Absent|Inferred|False|True|True
+human_sacrifice|-305|-218|Ptolemaic Kingdom I|eg_ptolemaic_k_1|EgPtol1|A|Absent|Inferred|False|True|True
+human_sacrifice|-303|-194|Maurya Empire|in_mauryan_emp|InMaury|A|Absent|Confident|False|True|True
+human_sacrifice|-300|-282|Lysimachus Kingdom|tr_lysimachus_k|TrLysim|A|Absent|Inferred|False|True|True
+human_sacrifice|-300|-101|Monte Alban Late I|mx_monte_alban_1_late|MxAlb1L|P|Present|Confident|False|True|True
+human_sacrifice|-300|249|Kansai - Yayoi Period|jp_yayoi|JpYayoi|A|Absent|Confident|True|True|True
+Human_sacrifice|-300|249|Kansai - Yayoi Period|jp_yayoi|JpYayoi|P|Present|Confident|True|True|True
+human_sacrifice|-264|-134|Middle Roman Republic|it_roman_rep_2|ItRomMR|P|Present|Confident|False|True|True
+human_sacrifice|-250|49|Jenne-jeno I|ml_jenne_jeno_1|MlJeJe1|U|Unknown|Confident|False|True|True
+human_sacrifice|-248|-130|Greco-Bactrian Kingdom|af_greco_bactrian_k|AfGrBct|A|Absent|Inferred|False|True|True
+human_sacrifice|-217|-32|Ptolemaic Kingdom II|eg_ptolemaic_k_2|EgPtol2|A|Absent|Inferred|False|True|True
+human_sacrifice|-209|-60|Xiongnu Imperial Confederation|mn_hunnu_emp|MnXngnM|P|Present|Inferred|False|True|True
+human_sacrifice|-205|-101|Post-Mauryan Kingdoms|in_post_mauryan_k|InDecKg|A|Absent|Confident|False|True|True
+human_sacrifice|-202|9|Western Han Empire|cn_western_han_dyn|CnWHan*|P~A|Transitional (Present -> Absent)|Inferred|False|True|True
+human_sacrifice|-174|-27|La Tene C2-D|fr_la_tene_c2_d|FrTeneC|P|Present|Confident|False|True|True
+human_sacrifice|-150|299|Cahokia - Middle Woodland|us_woodland_2|USMisMW|A|Absent|Inferred|False|True|True
+human_sacrifice|-145|-96|Indo-Greek Kingdom|pk_indo_greek_k|PkIndGr|A|Absent|Confident|False|True|True
+human_sacrifice|-143|24|Parthian Empire I|ir_parthian_emp_1|IrPart1|A|Absent|Inferred|False|True|True
+human_sacrifice|-141|-63|Yehuda|il_judea|IlJudea|A|Absent|Confident|False|True|True
+human_sacrifice|-133|-31|Late Roman Republic|it_roman_rep_3|ItRomLR|P|Present|Confident|False|True|True
+human_sacrifice|-129|-95|Late Cappadocia|tr_cappadocia_2|TrCappL|A|Absent|Inferred|False|True|True
+human_sacrifice|-129|29|Tocharians|af_tocharian|AfTochr|A|Absent|Inferred|False|True|True
+Human_sacrifice|-110|149|Kingdom of Saba and Dhu Raydan|ye_saba_k|YeSaRay|A|Absent|Inferred|False|True|True
+human_sacrifice|-100|199|Monte Alban II|mx_monte_alban_2|MxAlb2*|P|Present|Confident|False|True|True
+human_sacrifice|-100|203|Satavahana Empire|in_satavahana_emp|InSataL|A|Absent|Confident|False|True|True
+human_sacrifice|-59|99|Late Xiongnu|mn_hunnu_late|MnXngnL|P|Present|Inferred|False|True|True
+human_sacrifice|-31|199|Roman Empire - Principate|it_roman_principate|ItRomPr|A~P|Transitional (Absent -> Present)|Inferred|False|True|True
+human_sacrifice|1|199|Cuzco - Late Formative|pe_cuzco_1|PeCuzLF|A|Absent|Inferred|False|True|True
+human_sacrifice|25|215|Elymais II|ir_elymais_2|IrElym2|A|Absent|Inferred|False|True|True
+human_sacrifice|25|219|Eastern Han Empire|cn_eastern_han_dyn|CnEHan*|P~A|Transitional (Present -> Absent)|Inferred|False|True|True
+human_sacrifice|35|230|Kushan Empire|af_kushan_emp|AfKushn|A|Absent|Inferred|False|True|True
+human_sacrifice|50|399|Jenne-jeno II|ml_jenne_jeno_2|MlJeJe2|U|Unknown|Confident|False|True|True
+human_sacrifice|100|250|Xianbei Confederation|mn_xianbei|MnXianb|A|Absent|Inferred|False|True|True
+human_sacrifice|200|283|Roman Empire - Principate|it_roman_principate|ItRomPr|A|Absent|Confident|False|True|True
+human_sacrifice|200|499|Cuzco - Early Intermediate I|pe_cuzco_2|PeCuzE1|A|Absent|Inferred|False|True|True
+human_sacrifice|200|499|Monte Alban III|mx_monte_alban_3_a|MxAlb3A|P|Present|Confident|False|True|True
+human_sacrifice|205|487|Sasanid Empire I|ir_sassanid_emp_1|IrSasn1|A|Absent|Inferred|False|True|True
+human_sacrifice|225|539|Funan I|kh_funan_1|KhFunaE|U|Unknown|Confident|False|True|True
+human_sacrifice|250|537|Kansai - Kofun Period|jp_kofun|JpKofun|A|Absent|Confident|True|True|True
+human_sacrifice|250|537|Kansai - Kofun Period|jp_kofun|JpKofun|P|Present|Confident|True|True|True
+human_sacrifice|250|1049|Neguanje|co_neguanje|CoNahua|A|Absent|Inferred|False|True|True
+human_sacrifice|265|317|Western Jin|cn_western_jin_dyn|CnErJin|A|Absent|Confident|False|True|True
+Human_sacrifice|270|340|Himyar I|ye_himyar_1|YeHmyr1|A|Absent|Inferred|False|True|True
+human_sacrifice|285|394|Roman Empire - Dominate|tr_roman_dominate|TrRomDm|A|Absent|Confident|False|True|True
+human_sacrifice|286|335|Vakataka Kingdom|in_vakataka_k|InVakat|A|Absent|Confident|False|True|True
+human_sacrifice|300|449|Cahokia - Late Woodland I|us_woodland_3|USMisRo|A|Absent|Inferred|False|True|True
+human_sacrifice|300|551|Rouran Khaganate|mn_rouran_khaganate|MnRourn|A|Absent|Inferred|False|True|True
+Human_sacrifice|350|599|Axum II|et_aksum_emp_2|EtAksm2|A|Absent|Inferred|False|True|True
+Human_sacrifice|378|525|Himyar II|ye_himyar_2|YeHmyr2|A|Absent|Inferred|False|True|True
+human_sacrifice|386|534|Northern Wei|cn_northern_wei_dyn|CnNWei*|A|Absent|Confident|False|True|True
+human_sacrifice|395|457|Western Roman Empire - Late Antiquity|it_western_roman_emp|ItRomWe|A|Absent|Confident|False|True|True
+human_sacrifice|395|631|East Roman Empire|tr_east_roman_emp|TrERom*|A|Absent|Confident|False|True|True
+human_sacrifice|400|899|Jenne-jeno III|ml_jenne_jeno_3|MlJeJe3|U|Unknown|Confident|False|True|True
+human_sacrifice|426|561|Hephthalites|af_hephthalite_emp|AfHepht|P|Present|Confident|True|True|True
+human_sacrifice|426|561|Hephthalites|af_hephthalite_emp|AfHepht|A|Absent|Confident|True|True|True
+human_sacrifice|450|599|Cahokia - Late Woodland II|us_woodland_4|USMisMu|A|Absent|Inferred|False|True|True
+human_sacrifice|451|540|Kadamba Empire|in_kadamba_emp|InKadam|A|Absent|Confident|False|True|True
+human_sacrifice|481|542|Early Merovingian|fr_merovingian_emp_1|FrMervE|A|Absent|Confident|False|True|True
+human_sacrifice|493|554|Ostrogothic Kingdom|it_ostrogoth_k|ItOstrg|A|Absent|Confident|False|True|True
+human_sacrifice|499|642|Sasanid Empire II|ir_sassanid_emp_2|IrSasn2|A|Absent|Inferred|False|True|True
+human_sacrifice|500|649|Cuzco - Early Intermediate II|pe_cuzco_3|PeCuzE2|A|Absent|Inferred|False|True|True
+human_sacrifice|500|731|Kalingga Kingdom|id_kalingga_k|IdKalin|U|Unknown|Confident|False|True|True
+human_sacrifice|500|899|Monte Alban IIIB and IV|mx_monte_alban_3_b_4|MxAlb3B|P|Present|Confident|False|True|True
+Human_sacrifice|538|710|Asuka|jp_asuka|JpAsuka|P|Present|Confident|True|True|True
+human_sacrifice|538|710|Asuka|jp_asuka|JpAsuka|A|Absent|Confident|True|True|True
+human_sacrifice|540|639|Funan II|kh_funan_2|KhFunaL|U|Unknown|Confident|False|True|True
+human_sacrifice|543|686|Middle Merovingian|fr_merovingian_emp_2|FrMervM|A|Absent|Confident|False|True|True
+human_sacrifice|543|753|Chalukyas of Badami|in_badami_chalukya_emp|InChaBd|A|Absent|Confident|False|True|True
+Human_sacrifice|550|825|Chenla|kh_chenla|KhChenl|P|Present|Confident|True|True|True
+Human_sacrifice|550|825|Chenla|kh_chenla|KhChenl|A|Absent|Confident|True|True|True
+human_sacrifice|568|710|Exarchate of Ravenna|it_ravenna_exarchate|ItRav**|A|Absent|Confident|False|True|True
+human_sacrifice|581|617|Sui Dynasty|cn_sui_dyn|CnSui**|A|Absent|Confident|False|True|True
+human_sacrifice|582|603|Western Turk Khaganate|kg_western_turk_khaganate|KgWTurk|P|Present|Inferred|False|True|True
+human_sacrifice|583|630|Eastern Turk Khaganate|mn_turk_khaganate_1|MnETurk|P|Present|Inferred|False|True|True
+human_sacrifice|600|749|Cahokia - Late Woodland III|us_woodland_5|USMisPa|A|Absent|Inferred|False|True|True
+human_sacrifice|604|711|Sogdiana - City-States Period|uz_sogdiana_city_states|UzSogdi|A|Absent|Inferred|False|True|True
+human_sacrifice|618|762|Tang Dynasty I|cn_tang_dyn_1|CnTangE|A|Absent|Confident|False|True|True
+Human_sacrifice|632|661|Yemen Hijaz|sa_rashidun_dyn|SaRashd|A|Absent|Confident|False|True|True
+human_sacrifice|632|823|Byzantine Empire I|tr_byzantine_emp_1|TrByzM1|A|Absent|Confident|False|True|True
+human_sacrifice|650|999|Wari Empire|pe_wari_emp|PeWari*|P|Present|Confident|False|True|True
+human_sacrifice|661|750|Umayyad Caliphate|sy_umayyad_cal|SyCalUm|A|Absent|Confident|False|True|True
+human_sacrifice|684|744|Second Turk Khaganate|mn_turk_khaganate_2|MnTurk2|P|Present|Inferred|False|True|True
+human_sacrifice|687|750|Proto-Carolingian|fr_merovingian_emp_3|FrMervL|A|Absent|Confident|False|True|True
+human_sacrifice|711|903|Republic of St Peter I|it_st_peter_rep_1|ItStPet|A|Absent|Confident|False|True|True
+Human_sacrifice|732|1019|Medang Kingdom|id_medang_k|IdMedng|P|Present|Confident|True|True|True
+Human_sacrifice|732|1019|Medang Kingdom|id_medang_k|IdMedng|A|Absent|Confident|True|True|True
+human_sacrifice|745|840|Uigur Khaganate|mn_uygur_khaganate|MnUigur|P|Present|Confident|True|True|True
+human_sacrifice|745|840|Uigur Khaganate|mn_uygur_khaganate|MnUigur|A|Absent|Confident|True|True|True
+human_sacrifice|750|899|Cahokia - Emergent Mississippian I|us_emergent_mississippian_1|USMisSp|A|Absent|Inferred|False|True|True
+human_sacrifice|750|946|Abbasid Caliphate I|iq_abbasid_cal_1|IqAbbs1|A|Absent|Confident|False|True|True
+human_sacrifice|752|839|Carolingian Empire I|fr_carolingian_emp_1|FrCarlE|A|Absent|Confident|False|True|True
+human_sacrifice|757|973|Rashtrakuta Empire|in_rashtrakuta_emp|InRasht|A|Absent|Confident|False|True|True
+human_sacrifice|763|907|Tang Dynasty II|cn_tang_dyn_2|CnTangL|A|Absent|Confident|False|True|True
+human_sacrifice|794|1184|Heian|jp_heian|JpHeian|A|Absent|Confident|False|True|True
+human_sacrifice|802|1100|Early Angkor|kh_angkor_1|KhAngkE|P|Present|Confident|True|True|True
+Human_sacrifice|802|1100|Early Angkor|kh_angkor_1|KhAngkE|A|Absent|Confident|True|True|True
+Human_sacrifice|822|1037|Yemen Ziyad Dynasty|ye_ziyad_dyn|YeZiyad|A|Absent|Confident|False|True|True
+human_sacrifice|824|960|The Emirate of Crete|gr_crete_emirate|GrCrEmr|A|Absent|Confident|False|True|True
+human_sacrifice|840|986|Carolingian Empire II|fr_carolingian_emp_2|FrCarlL|A|Absent|Confident|False|True|True
+human_sacrifice|841|907|Shiwei|mn_shiwei|MnShiwe|U|Unknown|Confident|False|True|True
+human_sacrifice|862|1192|Sind - Abbasid-Fatimid Period|pk_sind_abbasid_fatimid|PkSind1|A|Absent|Confident|False|True|True
+human_sacrifice|867|1072|Byzantine Empire II|tr_byzantine_emp_2|TrByzM2|A|Absent|Confident|False|True|True
+human_sacrifice|868|908|Egypt - Tulunid-Ikhshidid Period|eg_thulunid_ikhshidid|EgTulIk|A|Absent|Confident|False|True|True
+human_sacrifice|876|990|Samanid Empire|uz_samanid_emp|UzSamnd|A|Absent|Confident|False|True|True
+human_sacrifice|900|999|Jenne-jeno IV|ml_jenne_jeno_4|MlJeJe4|U|Unknown|Confident|False|True|True
+human_sacrifice|900|1049|Cahokia - Emergent Mississippian II|us_emergent_mississippian_2|USMisME|A|Absent|Inferred|False|True|True
+human_sacrifice|900|1520|Monte Alban V|mx_monte_alban_5|MxAlb5*|P|Present|Confident|False|True|True
+human_sacrifice|904|1197|Rome - Republic of St Peter II|it_st_peter_rep_2|ItPapEM|A|Absent|Confident|False|True|True
+human_sacrifice|907|1125|Khitan I|mn_khitan_1|MnKhitn|P|Present|Confident|False|True|True
+human_sacrifice|909|1170|Fatimid Caliphate|tn_fatimid_cal|TnFatim|A|Absent|Confident|False|True|True
+human_sacrifice|930|1000|Icelandic Commonwealth|is_icelandic_commonwealth|IsCommw|P|Present|Inferred|False|True|True
+human_sacrifice|947|1055|Buyid Confederation|ir_buyid_confederation|IrBuyid|A|Absent|Confident|False|True|True
+human_sacrifice|960|1126|Northern Song|cn_northern_song_dyn|CnNSong|A|Absent|Confident|False|True|True
+human_sacrifice|974|1055|Chalukyas of Kalyani|in_kalyani_chalukya_emp|InChaKl|A|Absent|Confident|False|True|True
+human_sacrifice|987|1149|Proto-French Kingdom|fr_capetian_k_1|FrCaptE|A|Absent|Confident|False|True|True
+human_sacrifice|991|1089|Kara-Khanids|kg_kara_khanid_dyn|KgKarKh|A|Absent|Confident|False|True|True
+human_sacrifice|1000|1077|Middle Wagadu Empire|mr_wagadu_2|MrWagdM|P|Present|Confident|False|True|True
+human_sacrifice|1000|1199|Hawaii I|us_hawaii_1|Hawaii1|A|Absent|Inferred|False|True|True
+human_sacrifice|1000|1249|Cuzco - Late Intermediate I|pe_cuzco_5|PeCuzL1|A|Absent|Inferred|False|True|True
+human_sacrifice|1001|1262|Icelandic Commonwealth|is_icelandic_commonwealth|IsCommw|A|Absent|Confident|False|True|True
+Human_sacrifice|1038|1174|Yemen - Era of Warlords|ye_warlords|YeWarLd|A|Absent|Confident|False|True|True
+Human_sacrifice|1049|1222|Kediri Kingdom|id_kediri_k|IdKedir|A|Absent|Confident|True|True|True
+human_sacrifice|1049|1222|Kediri Kingdom|id_kediri_k|IdKedir|P|Present|Confident|True|True|True
+human_sacrifice|1050|1524|Tairona|co_tairona|CoTairo|A|Absent|Inferred|False|True|True
+human_sacrifice|1055|1199|Cahokia - Lohman-Stirling|us_cahokia_1|USCahoE|P|Present|Confident|False|True|True
+human_sacrifice|1073|1203|Byzantine Empire III|tr_byzantine_emp_3|TrByzM3|A|Absent|Confident|False|True|True
+human_sacrifice|1090|1157|Seljuk Sultanate|ir_seljuk_sultanate|IrSeljq|A|Absent|Confident|False|True|True
+human_sacrifice|1093|1243|Rum Sultanate|tr_rum_sultanate|TrRum**|A|Absent|Confident|False|True|True
+human_sacrifice|1100|1202|Later Wagadu Empire|mr_wagadu_3|MrWagdL|P|Present|Inferred|False|True|True
+human_sacrifice|1126|1205|Early Mongols|mn_mongol_early|MnMongE|P|Present|Confident|False|True|True
+human_sacrifice|1127|1234|Jin Dynasty|cn_later_great_jin|CnLrJin|A|Absent|Confident|False|True|True
+human_sacrifice|1150|1219|Classical Angkor|kh_angkor_2|KhAngkC|A|Absent|Confident|True|True|True
+Human_sacrifice|1150|1220|Classical Angkor|kh_angkor_2|KhAngkC|P|Present|Confident|True|True|True
+human_sacrifice|1150|1327|French Kingdom - Late Capetian|fr_capetian_k_2|FrCaptL|A|Absent|Confident|False|True|True
+human_sacrifice|1171|1250|Ayyubid Sultanate|eg_ayyubid_sultanate|EgAyyub|A|Absent|Confident|False|True|True
+human_sacrifice|1185|1333|Kamakura Shogunate|jp_kamakura|JpKamak|A|Absent|Confident|False|True|True
+human_sacrifice|1191|1207|Abbasid Caliphate II|iq_abbasid_cal_2|IqAbbs2|A|Absent|Confident|False|True|True
+human_sacrifice|1192|1253|Hoysala Kingdom|in_hoysala_k|InHoysa|A|Absent|Confident|False|True|True
+human_sacrifice|1193|1206|Ghur Principality|af_ghur_principality|AfGhurd|A|Absent|Confident|False|True|True
+human_sacrifice|1198|1308|Papal States - High Medieval Period|it_papal_state_1|ItPapHM|A|Absent|Confident|False|True|True
+human_sacrifice|1200|1274|Cahokia - Moorehead|us_cahokia_2|USCahoL|P|Present|Inferred|False|True|True
+human_sacrifice|1200|1349|Hawaii II|us_hawaii_2|Hawaii2|A|Absent|Inferred|False|True|True
+Human_sacrifice|1205|1563|Republic of Venice III|it_venetian_rep_3|ItVenR3|A|Absent|Confident|False|True|True
+human_sacrifice|1206|1367|Mongol Empire|mn_mongol_emp|MnMngKh|P|Present|Confident|False|True|True
+human_sacrifice|1207|1339|Delhi Sultanate|in_delhi_sultanate|InDelh*|A|Absent|Confident|False|True|True
+human_sacrifice|1220|1431|Late Angkor|kh_angkor_3|KhAngkL|A|Absent|Inferred|False|True|True
+Human_sacrifice|1229|1453|Rasulid Dynasty|ye_resulid_dyn|YeRasul|A|Absent|Confident|False|True|True
+human_sacrifice|1235|1410|Mali Empire|ml_mali_emp|MlMali*|P|Present|Inferred|False|True|True
+human_sacrifice|1250|1399|Cuzco - Late Intermediate II|pe_cuzco_6|PeCuzL2|A|Absent|Inferred|False|True|True
+human_sacrifice|1260|1347|Egypt - Mamluk Sultanate I|eg_mamluk_sultanate_1|EgMamBh|A|Absent|Confident|False|True|True
+human_sacrifice|1263|1326|Ilkhanate|ir_il_khanate|IrIlkhn|P|Present|Inferred|False|True|True
+human_sacrifice|1263|1361|Chagatai Khanate|uz_chagatai_khanate|UzChagt|P|Present|Inferred|False|True|True
+human_sacrifice|1263|1380|Kingdom of Norway II|no_norway_k_2|NorKing|A|Absent|Confident|False|True|True
+human_sacrifice|1271|1367|Great Yuan|cn_yuan_dyn|CnYuan*|P|Present|Confident|False|True|True
+human_sacrifice|1275|1399|Cahokia - Sand Prairie|us_cahokia_3|USMisSd|P|Present|Inferred|False|True|True
+human_sacrifice|1280|1310|Kampili Kingdom|in_kampili_k|InKampi|A|Absent|Confident|False|True|True
+human_sacrifice|1292|1518|Majapahit Kingdom|id_majapahit_k|IdMajap|P|Present|Confident|True|True|True
+Human_sacrifice|1292|1518|Majapahit Kingdom|id_majapahit_k|IdMajap|A|Absent|Confident|True|True|True
+human_sacrifice|1328|1449|French Kingdom - Early Valois|fr_valois_k_1|FrValoE|A|Absent|Confident|False|True|True
+human_sacrifice|1336|1466|Ashikaga Shogunate|jp_ashikaga|JpAshik|A|Absent|Confident|False|True|True
+human_sacrifice|1337|1646|Vijayanagara Empire|in_vijayanagara_emp|InVijay|A|Absent|Confident|False|True|True
+human_sacrifice|1339|1501|Ak Koyunlu|ir_ak_koynlu|IrAkKoy|A|Absent|Confident|False|True|True
+human_sacrifice|1340|1519|Sind - Samma Dynasty|pk_samma_dyn|PkSind2|A|Absent|Confident|False|True|True
+human_sacrifice|1348|1411|Egypt - Mamluk Sultanate II|eg_mamluk_sultanate_2|EgMamCP|A|Absent|Confident|False|True|True
+human_sacrifice|1350|1580|Hawaii II|us_hawaii_2|Hawaii2|P|Present|Inferred|False|True|True
+human_sacrifice|1368|1463|Great Ming|cn_ming_dyn|CnMing*|P~A|Transitional (Present -> Absent)|Inferred|False|True|True
+human_sacrifice|1368|1580|Late Mongols|mn_mongol_late|MnMongL|P|Present|Confident|False|True|True
+human_sacrifice|1370|1526|Timurid Empire|uz_timurid_emp|UzTimur|A|Absent|Confident|False|True|True
+human_sacrifice|1378|1526|Papal States - Renaissance Period|it_papal_state_2|ItPapRn|A|Absent|Confident|False|True|True
+human_sacrifice|1393|1402|Ottoman Emirate|tr_ottoman_emirate|TrOttm1|A|Absent|Confident|False|True|True
+human_sacrifice|1400|1531|Inca Empire|pe_inca_emp|PeInca*|P|Present|Confident|False|True|True
+human_sacrifice|1400|1632|Sakha - Early|ru_sakha_early|RuYakuE|P|Present|Confident|False|True|True
+human_sacrifice|1400|1639|Oneota|us_oneota|USOneot|A|Absent|Inferred|False|True|True
+human_sacrifice|1412|1516|Egypt - Mamluk Sultanate III|eg_mamluk_sultanate_3|EgMamBu|A|Absent|Confident|False|True|True
+human_sacrifice|1421|1516|Ottoman Empire I|tr_ottoman_emp_1|TrOttm2|A|Absent|Confident|False|True|True
+human_sacrifice|1432|1593|Khmer Kingdom|kh_khmer_k|KhCambd|A|Absent|Inferred|False|True|True
+human_sacrifice|1450|1588|French Kingdom - Late Valois|fr_valois_k_2|FrValoL|A|Absent|Confident|False|True|True
+Human_sacrifice|1454|1517|Yemen - Tahirid Dynasty|ye_tahirid_dyn|YeTahir|A|Absent|Confident|False|True|True
+human_sacrifice|1464|1643|Great Ming|cn_ming_dyn|CnMing*|A|Absent|Confident|False|True|True
+human_sacrifice|1467|1567|Warring States Japan|jp_sengoku_jidai|JpSengk|A|Absent|Confident|False|True|True
+human_sacrifice|1493|1590|Songhai Empire - Askiya Dynasty|ml_songhai_2|MlSong2|P|Present|Inferred|False|True|True
+human_sacrifice|1501|1701|Akan - Pre-Ashanti|gh_akan|GhAshnE|P|Present|Confident|False|True|True
+human_sacrifice|1505|1722|Safavid Empire|ir_safavid_emp|IrSafvd|A|Absent|Confident|False|True|True
+human_sacrifice|1516|1700|Spanish Empire I|es_spanish_emp_1|EsHabsb|A|Absent|Confident|False|True|True
+human_sacrifice|1517|1682|Ottoman Empire II|tr_ottoman_emp_2|TrOttm3|A|Absent|Confident|False|True|True
+human_sacrifice|1527|1647|Papal States - Medieval Period I|it_papal_state_3|ItPapM1|A|Absent|Confident|False|True|True
+human_sacrifice|1534|1830|Shuar - Colonial|ec_shuar_1|EcJivaE|A|Absent|Inferred|False|True|True
+human_sacrifice|1566|1713|Haudenosaunee Confederacy - Early|us_haudenosaunee_1|UsIroqE|P|Present|Confident|False|True|True
+human_sacrifice|1568|1602|Japan - Azuchi-Momoyama|jp_azuchi_momoyama|JpAzMom|A|Absent|Confident|False|True|True
+human_sacrifice|1568|1703|Mataram Sultanate|id_mataram_k|IdMatrm|A|Absent|Confident|False|True|True
+Human_sacrifice|1580|1649|Hawaii III|us_hawaii_3|Hawaii3|P|Present|Inferred|False|True|True
+human_sacrifice|1581|1689|Late Mongols|mn_mongol_late|MnMongL|A|Absent|Confident|False|True|True
+human_sacrifice|1589|1659|French Kingdom - Early Bourbon|fr_bourbon_k_1|FrBurbE|A|Absent|Confident|False|True|True
+human_sacrifice|1591|1618|Saadi Sultanate|ma_saadi_sultanate|MaSaadi|P|Present|Inferred|False|True|True
+human_sacrifice|1594|1767|Ayutthaya|th_ayutthaya|ThAyuth|P|Present|Confident|False|True|True
+human_sacrifice|1599|1747|Khanate of Bukhara|uz_janid_dyn|UzJanid|A|Absent|Confident|False|True|True
+human_sacrifice|1603|1868|Tokugawa Shogunate|jp_tokugawa_shogunate|JpTokgw|A|Absent|Confident|False|True|True
+human_sacrifice|1637|1805|Yemen - Qasimid Dynasty|ye_qasimid_dyn|YeQasmi|A|Absent|Confident|False|True|True
+human_sacrifice|1640|1717|Early Illinois Confederation|us_early_illinois_confederation|USIllin|A|Absent|Inferred|False|True|True
+human_sacrifice|1643|1900|Sakha - Late|ru_sakha_late|RuYakuL|A|Absent|Confident|False|True|True
+human_sacrifice|1644|1795|Early Qing|cn_qing_dyn_1|CnQingE|A|Absent|Confident|False|True|True
+human_sacrifice|1648|1800|Papal States - Medieval Period II|it_papal_state_4|ItPapM2|A|Absent|Confident|False|True|True
+human_sacrifice|1650|1711|Segou Kingdom|ml_segou_k|MlSegou|P|Present|Inferred|False|True|True
+human_sacrifice|1650|1777|Hawaii III|us_hawaii_3|Hawaii3|P|Present|Confident|False|True|True
+human_sacrifice|1650|1841|Iban - Pre-Brooke|id_iban_1|IdBrokE|P|Present|Inferred|False|True|True
+human_sacrifice|1660|1788|French Kingdom - Late Bourbon|fr_bourbon_k_2|FrBurbL|A|Absent|Confident|False|True|True
+human_sacrifice|1683|1839|Ottoman Empire III|tr_ottoman_emp_3|TrOttm4|A|Absent|Confident|False|True|True
+human_sacrifice|1687|1720|Mughal Empire|in_mughal_emp|InMugl*|A|Absent|Confident|False|True|True
+human_sacrifice|1695|1745|Zungharian Empire|mn_zungharian_emp|MnZungh|A|Absent|Inferred|False|True|True
+human_sacrifice|1701|1895|Hmong - Late Qing|cn_hmong_1|CnHQngL|A|Absent|Inferred|False|True|True
+human_sacrifice|1702|1895|Ashanti Empire|gh_ashanti_emp|GhAshnL|P|Present|Confident|False|True|True
+human_sacrifice|1712|1818|Bamana kingdom|ml_bamana_k|MlBaman|P|Present|Inferred|False|True|True
+human_sacrifice|1714|1848|Haudenosaunee Confederacy - Late|us_haudenosaunee_2|UsIroqL|P~A|Transitional (Present -> Absent)|Inferred|False|True|True
+human_sacrifice|1734|1883|Orokaiva - Pre-Colonial|pg_orokaiva_pre_colonial|PgOrokE|A|Absent|Inferred|False|True|True
+human_sacrifice|1748|1826|Durrani Empire|af_durrani_emp|AfDurrn|A|Absent|Confident|False|True|True
+Human_sacrifice|1757|1858|British East India Company|in_east_india_co|BdEastIndiaCompany|A|Absent|Confident|False|True|True
+human_sacrifice|1775|1867|Early Garo|in_achik_1|InGaroE|P|Present|Confident|False|True|True
+human_sacrifice|1775|1885|Chuuk - Early Truk|fm_truk_1|FmTrukE|P|Present|Confident|False|True|True
+human_sacrifice|1778|1803|Kingdom of Hawaii - Kamehameha Period|us_kamehameha_k|USKameh|P|Present|Confident|False|True|True
+human_sacrifice|1782|1873|Rattanakosin|th_rattanakosin|ThRattn|P|Present|Confident|False|True|True
+human_sacrifice|1794|1925|Qajar|ir_qajar_dyn|IrQajar|A|Absent|Confident|False|True|True
+human_sacrifice|1796|1912|Late Qing|cn_qing_dyn_2|CnQingL|A|Absent|Confident|False|True|True
+human_sacrifice|1804|1819|Kingdom of Hawaii - Kamehameha Period|us_kamehameha_k|USKameh|A|Absent|Confident|False|True|True
+human_sacrifice|1820|1898|Kingdom of Hawaii - Post-Kamehameha Period|us_hawaii_k|USHawai|A|Absent|Confident|False|True|True
+human_sacrifice|1873|1919|Ottoman Empire IV|tr_ottoman_emp_4|TrOttm5|A|Absent|Confident|False|True|True
+human_sacrifice|1884|1942|Orokaiva - Colonial|pg_orokaiva_colonial|PgOrokL|A|Absent|Inferred|False|True|True
+Human_sacrifice|||Macedonian Empire|gr_macedonian_emp|GrMaced|A|Absent|Inferred|False|True|True
