@@ -24,6 +24,18 @@ The following datasets were used:
  - Human sacrifice dataset. Available as the SI of the preprint and included here as `human_sacrifice 30 May 2024.csv`
  - Variable descriptions, created manually from the Equinox release, and included here as `preprocessing_updated/variables.csv`
 
+All data is available under the Creative Commons Attribution Non-Commercial Share-Alike (CC BY-NC-SA) license, see: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+If using the data, please cite the above [preprint](https://osf.io/ve26m) and the following previous publications by the Seshat team:
+```
+Benam, M. et al. (2022). Seshat Data: Equinox Packaged Data (1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.6642229
+
+Turchin P. et al. 2015. Seshat: The Global History Databank. Cliodynamics 6(1):77–107. https://doi.org/10.21237/C7clio6127917
+
+Turchin P. et al. 2017. Quantitative historical analysis uncovers a single dimension of complexity that structures global variation in human social organization. PNAS. http://www.pnas.org/content/early/2017/12/20/1708800115.full
+```
+
+
 ## Running the scripts
 
 The `preprocessing_updated` folder contains three scripts that perform necessary preprocessing on the Equinox dataset before the main analysis. The output of this is already included in this repository, so it is not necessary to rerun them, however, they are included for completeness and reproducibility. The three scripts should be run in the order indicated by the numeric index in their file names. The scripts should be run with the working directory set to the `preprocessing_updated` subfolder (the `setwd()` call at the beginning of the scripts should be adjusted accordingly. These scripts will generate the following files:
